@@ -1,0 +1,4 @@
+Model,k,Silhouette_Score,Davies_Bouldin_Index,Calinski_Harabasz_Index
+K-Means,6,0.2783,1.1885,2948.98
+Agglomerative (Ward),6,0.2191,1.3396,2384.18
+Gaussian Mixture (GMM),6,0.148,1.9545,1614.48

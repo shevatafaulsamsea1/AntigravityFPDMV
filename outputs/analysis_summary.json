@@ -1,0 +1,80 @@
+{
+  "dataset_shape": [
+    8950,
+    18
+  ],
+  "n_duplicates": 0,
+  "missing_before": {
+    "CREDIT_LIMIT": 1,
+    "MINIMUM_PAYMENTS": 313
+  },
+  "medians_imputed": {
+    "CREDIT_LIMIT": 3000.0,
+    "MINIMUM_PAYMENTS": 312.343947
+  },
+  "skewed_log1p_cols": [
+    "BALANCE",
+    "BALANCE_FREQUENCY",
+    "PURCHASES",
+    "ONEOFF_PURCHASES",
+    "INSTALLMENTS_PURCHASES",
+    "CASH_ADVANCE",
+    "ONEOFF_PURCHASES_FREQUENCY",
+    "CASH_ADVANCE_FREQUENCY",
+    "CASH_ADVANCE_TRX",
+    "PURCHASES_TRX",
+    "CREDIT_LIMIT",
+    "PAYMENTS",
+    "MINIMUM_PAYMENTS",
+    "PRC_FULL_PAYMENT"
+  ],
+  "pca_n_components": 6,
+  "pca_cumulative_variance": 0.8478,
+  "model_comparison_k6": [
+    {
+      "Model": "K-Means",
+      "k": 6,
+      "Silhouette_Score": 0.2783,
+      "Davies_Bouldin_Index": 1.1885,
+      "Calinski_Harabasz_Index": 2948.98
+    },
+    {
+      "Model": "Agglomerative (Ward)",
+      "k": 6,
+      "Silhouette_Score": 0.2191,
+      "Davies_Bouldin_Index": 1.3396,
+      "Calinski_Harabasz_Index": 2384.18
+    },
+    {
+      "Model": "Gaussian Mixture (GMM)",
+      "k": 6,
+      "Silhouette_Score": 0.148,
+      "Davies_Bouldin_Index": 1.9545,
+      "Calinski_Harabasz_Index": 1614.48
+    }
+  ],
+  "kmeans_stability_ari_mean": 0.9972,
+  "kmeans_stability_ari_min": 0.9951,
+  "top_5_discriminating_features": [
+    {
+      "Feature": "PURCHASES",
+      "Importance": 0.11094920593679325
+    },
+    {
+      "Feature": "PURCHASES_FREQUENCY",
+      "Importance": 0.10145477403088853
+    },
+    {
+      "Feature": "PURCHASES_TRX",
+      "Importance": 0.0999276113791992
+    },
+    {
+      "Feature": "ONEOFF_PURCHASES",
+      "Importance": 0.08852986658523651
+    },
+    {
+      "Feature": "PURCHASES_INSTALLMENTS_FREQUENCY",
+      "Importance": 0.0701972629662014
+    }
+  ]
+}
